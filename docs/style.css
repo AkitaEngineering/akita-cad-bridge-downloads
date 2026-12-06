@@ -141,7 +141,9 @@ h1 span { white-space: nowrap; }
 .demo-card figcaption { border-top: 1px solid var(--line); padding: .55rem .7rem; color: var(--muted); font-size: .875rem; }
 
 .install { background: #e3eee5; }
-.install .text-link { display: inline-block; margin-top: 1.35rem; }
+.checksums { display: grid; gap: .45rem; margin: 1.35rem 0 0; padding: 0; list-style: none; font-weight: 700; }
+.install details { margin-top: .8rem; }
+.install summary { cursor: pointer; font-weight: 650; }
 .steps { margin: 0; padding-left: 1.7rem; }
 .steps li { margin-bottom: 1.25rem; padding: 0 0 1.25rem .2rem; border-bottom: 1px solid #b2c7b8; }
 .steps li:last-child { margin: 0; padding-bottom: 0; border: 0; }

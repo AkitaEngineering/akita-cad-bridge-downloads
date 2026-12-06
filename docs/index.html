@@ -35,10 +35,11 @@
           <h1 id="hero-title">Six-axis control for <em>Onshape</em> <span>on Linux.</span></h1>
           <p>Use your 3Dconnexion SpaceMouse to pan, zoom, orbit and roll the model in the Onshape viewport.</p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/download/v0.1.0-alpha.2/akita-cad-bridge-0.1.0-alpha.2-linux-x86_64.tar.gz">Download for Linux x86‑64</a>
+            <a class="button primary" href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/download/v0.1.0-alpha.3/akita-cad-bridge-0.1.0-alpha.3-linux-x86_64.tar.gz">Download Linux archive</a>
+            <a class="button secondary" href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/download/v0.1.0-alpha.3/Akita-CAD-Bridge-0.1.0-alpha.3-x86_64.AppImage">Download AppImage</a>
             <a class="text-link" href="#install">Install guide</a>
           </div>
-          <p class="build"><span></span> Technical preview · v0.1.0-alpha.2</p>
+          <p class="build"><span></span> Linux x86‑64 · Technical preview · v0.1.0-alpha.3</p>
         </div>
         <figure class="hero-image">
           <img src="assets/cad-orbit.webp" width="1536" height="1024" alt="CAD illustration of a machined bearing housing surrounded by teal navigation guides.">
@@ -79,19 +80,25 @@
           <p class="label">Installation</p>
           <h2 id="install-title">Set up the bridge.</h2>
           <p>Use a 64-bit Linux desktop with a compatible SpaceMouse and a browser profile for Onshape.</p>
-          <a class="text-link" href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/download/v0.1.0-alpha.2/akita-cad-bridge-0.1.0-alpha.2-linux-x86_64.tar.gz.sha256">Download the SHA‑256 checksum</a>
+          <ul class="checksums" aria-label="SHA-256 checksums">
+            <li><a href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/download/v0.1.0-alpha.3/akita-cad-bridge-0.1.0-alpha.3-linux-x86_64.tar.gz.sha256">Archive SHA‑256 checksum</a></li>
+            <li><a href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/download/v0.1.0-alpha.3/Akita-CAD-Bridge-0.1.0-alpha.3-x86_64.AppImage.sha256">AppImage SHA‑256 checksum</a></li>
+          </ul>
         </div>
         <ol class="steps">
           <li>
-            <h3>Extract the download.</h3>
-            <p>Open a terminal in the extracted folder and run the device check.</p>
-            <pre><code>./akita-cad-bridge devices</code></pre>
+            <h3>Open the control panel.</h3>
+            <p>Mark the AppImage executable in your file manager and open it. The control panel opens in your default browser. With the archive, extract it and run the command below in the extracted folder.</p>
+            <pre><code>./akita-cad-bridge desktop</code></pre>
+            <details>
+              <summary>AppImage FUSE fallback</summary>
+              <p>With the AppImage marked executable, run this command in your download folder.</p>
+              <pre><code>./Akita-CAD-Bridge-0.1.0-alpha.3-x86_64.AppImage --appimage-extract-and-run</code></pre>
+            </details>
           </li>
           <li>
             <h3>Start the local bridge.</h3>
-            <p>Trust the public certificate printed by the first command in your Onshape browser profile. Then start the bridge.</p>
-            <pre><code>./akita-cad-bridge certificate
-./akita-cad-bridge serve</code></pre>
+            <p>Choose your device in the control panel. Download and trust the public certificate in the browser profile you use for Onshape, then select <strong>Start bridge</strong>.</p>
           </li>
           <li>
             <h3>Open Onshape.</h3>
@@ -108,7 +115,7 @@
           <h2 id="status-title">Try it on your setup.</h2>
           <p>All six axes were exercised in a live Onshape assembly with simulated motion. Physical six-axis validation is pending.</p>
         </div>
-        <a class="button secondary" href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/tag/v0.1.0-alpha.2">Read the preview notes</a>
+        <a class="button secondary" href="https://github.com/AkitaEngineering/akita-cad-bridge-downloads/releases/tag/v0.1.0-alpha.3">Read the preview notes</a>
       </div>
     </section>
   </main>
